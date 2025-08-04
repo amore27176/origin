@@ -1,4 +1,4 @@
-.PHONY: up down bash logs stop build composer-install
+.PHONY: up down bash logs stop build composer-install test
 
 up:
 	docker compose up -d
@@ -20,3 +20,6 @@ build:
 
 composer-install:
 	docker compose exec php-fpm composer install
+
+test:
+    @echo "No tests yet..."
