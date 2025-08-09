@@ -22,4 +22,4 @@ composer-install:
 	docker compose exec php-fpm composer install
 
 test:
-    @echo "No tests yet..."
+	@echo "No tests yet..."
